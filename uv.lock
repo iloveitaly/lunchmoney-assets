@@ -505,7 +505,7 @@ wheels = [
 
 [[package]]
 name = "firecrawl-py"
-version = "4.60.0"
+version = "4.62.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -517,9 +517,9 @@ dependencies = [
     { name = "requests" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3b/30/6610d389affd68838dfcf8aac4ed9aa8dd869c1adb0a3fa00e2f7340c48a/firecrawl_py-4.60.0.tar.gz", hash = "sha256:87598e2378eefb5792dfa26660c4c3f8f2309813f9f794f0198db164eb006010", size = 168287, upload-time = "2026-12-02T15:22:50.201Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8b/85/e8439fa20cefca87c79c3ab2a9d01cc3e8fea44448733fb753aa8c4fdbb2/firecrawl_py-4.62.0.tar.gz", hash = "sha256:c53838b289d53bbf971080977207149ae437c13fc02b161425f76c36802a92b3", size = 168723, upload-time = "2026-12-13T20:25:18.488Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d8/ee/fae69822c10619320fd6268a8ebd32fef77eeb24cb597ff8e155b1610330/firecrawl_py-4.60.0-py3-none-any.whl", hash = "sha256:0f0e84be670d4bac67c103996629980088b3e4138c959824ff059699adebffef", size = 182911, upload-time = "2026-12-02T15:22:48.393Z" },
+    { url = "https://files.pythonhosted.org/packages/da/62/6bd8625eea1e50d1ede51ece212d38dabf076f31c7e03255be3f8a50b660/firecrawl_py-4.62.0-py3-none-any.whl", hash = "sha256:f4e908be7e1807ad6c765d31e373ad2409a2f775ad94aefb9b2f37f86fcfba5f", size = 183343, upload-time = "2026-12-13T20:25:16.607Z" },
 ]
 
 [[package]]
